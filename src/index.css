@@ -63,6 +63,7 @@
 			text-decoration-line: underline;
 			text-decoration-color: color-mix(in oklab, var(--color-accent-700) 50%, var(--color-gray-300) 100%);
 			text-underline-offset: 2px;
+			text-underline-thickness: 2px;
 			transition-property: color, text-decoration-color;
 			transition-timing-function: var(--default-transition-timing-function);
 			transition-duration: var(--default-transition-duration);
